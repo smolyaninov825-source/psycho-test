@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Глубинный профиль личности</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Слайд 0: Введение -->
+        <div class="slide active" id="slide-0">
+            <h1>🌌 Глубинный профиль личности</h1>
+            <div class="intro-text">
+                <p>Этот тест раскрывает ваш уникальный психологический архетип через 10 проективных вопросов.</p>
+                <p><strong>Как проходить:</strong> представляйте ситуации максимально ярко. Выбирайте вариант, который отзывается внутри первым — за долю секунды. Не анализируйте: здесь нет правильных ответов.</p>
+                <p>Вы можете вернуться назад и изменить ответ — ваш выбор будет подсвечен.</p>
+            </div>
+            <button class="btn" onclick="startTest()">Начать тест</button>
+        </div>
+
+        <!-- Вопрос 1 -->
+        <div class="slide" id="slide-1">
+            <div class="question-header"><span class="question-counter">Вопрос 1 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 10%"></div></div>
+            <div class="question">Вы входите в пустую, но странно уютную комнату. Что привлечёт ваше внимание в первую очередь?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(1,'A')"><span class="option-letter">A</span><span class="option-text">Расстановка мебели, окна, двери</span></div>
+                <div class="option" onclick="selectAnswer(1,'B')"><span class="option-letter">B</span><span class="option-text">Мягкость ковра, запах дерева, тепло воздуха</span></div>
+                <div class="option" onclick="selectAnswer(1,'C')"><span class="option-letter">C</span><span class="option-text">Один предмет в углу, который сразу притягивает взгляд</span></div>
+                <div class="option" onclick="selectAnswer(1,'D')"><span class="option-letter">D</span><span class="option-text">Свет, тени, тишина, звук собственного дыхания</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 2 -->
+        <div class="slide" id="slide-2">
+            <div class="question-header"><span class="question-counter">Вопрос 2 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 20%"></div></div>
+            <div class="question">Если бы фоновая атмосфера вашей жизни превратилась в непрерывный звук, что бы это было?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(2,'A')"><span class="option-letter">A</span><span class="option-text">Ровный шум дождя, тиканье часов</span></div>
+                <div class="option" onclick="selectAnswer(2,'B')"><span class="option-letter">B</span><span class="option-text">Треск камина, далёкие неразборчивые голоса</span></div>
+                <div class="option" onclick="selectAnswer(2,'C')"><span class="option-letter">C</span><span class="option-text">Резкий всплеск воды, внезапный аккорд</span></div>
+                <div class="option" onclick="selectAnswer(2,'D')"><span class="option-letter">D</span><span class="option-text">Тишина, в которой слышно только сердце</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 3 -->
+        <div class="slide" id="slide-3">
+            <div class="question-header"><span class="question-counter">Вопрос 3 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 30%"></div></div>
+            <div class="question">Вы находите старый деревянный ящик, запертый на сложный механизм. Какая мысль возникает первой?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(3,'A')"><span class="option-letter">A</span><span class="option-text">Найти способ открыть и разобраться, как устроен замок</span></div>
+                <div class="option" onclick="selectAnswer(3,'B')"><span class="option-letter">B</span><span class="option-text">Оставить закрытым — пусть тайна остаётся тайной</span></div>
+                <div class="option" onclick="selectAnswer(3,'C')"><span class="option-letter">C</span><span class="option-text">Взломать прямо сейчас, несмотря ни на что</span></div>
+                <div class="option" onclick="selectAnswer(3,'D')"><span class="option-letter">D</span><span class="option-text">Просто представить, что внутри, и не открывать</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 4 -->
+        <div class="slide" id="slide-4">
+            <div class="question-header"><span class="question-counter">Вопрос 4 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 40%"></div></div>
+            <div class="question">Человек в компании рассказывает историю, но вы точно знаете, что он ошибается в фактах. Что вы чувствуете внутри?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(4,'A')"><span class="option-letter">A</span><span class="option-text">Лёгкий дискомфорт и желание позже поправить факты</span></div>
+                <div class="option" onclick="selectAnswer(4,'B')"><span class="option-letter">B</span><span class="option-text">Теплоту — ему важно быть услышанным, факты не главное</span></div>
+                <div class="option" onclick="selectAnswer(4,'C')"><span class="option-letter">C</span><span class="option-text">Усмешку и желание подыграть и развить историю дальше</span></div>
+                <div class="option" onclick="selectAnswer(4,'D')"><span class="option-letter">D</span><span class="option-text">Ничего — просто наблюдаете за реакцией других</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 5 -->
+        <div class="slide" id="slide-5">
+            <div class="question-header"><span class="question-counter">Вопрос 5 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 50%"></div></div>
+            <div class="question">Вы идёте по густому туману. Из тумана появляется животное и уходит. Как вы понимаете, что делать дальше?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(5,'A')"><span class="option-letter">A</span><span class="option-text">Идёте по чётким следам его лап</span></div>
+                <div class="option" onclick="selectAnswer(5,'B')"><span class="option-letter">B</span><span class="option-text">Следуете за ним, доверяя внутреннему импульсу</span></div>
+                <div class="option" onclick="selectAnswer(5,'C')"><span class="option-letter">C</span><span class="option-text">Идёте в противоположную сторону — прокладываете свой путь</span></div>
+                <div class="option" onclick="selectAnswer(5,'D')"><span class="option-letter">D</span><span class="option-text">Остаётесь на месте и слушаете эхо его шагов</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 6 -->
+        <div class="slide" id="slide-6">
+            <div class="question-header"><span class="question-counter">Вопрос 6 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 60%"></div></div>
+            <div class="question">Вы стоите перед старым мостом через глубокое ущелье. Он выглядит хрупким, но ведёт к цели. Ваше первое движение?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(6,'A')"><span class="option-letter">A</span><span class="option-text">Оценить прочность и найти надёжный путь</span></div>
+                <div class="option" onclick="selectAnswer(6,'B')"><span class="option-letter">B</span><span class="option-text">Задуматься, стоит ли рисковать</span></div>
+                <div class="option" onclick="selectAnswer(6,'C')"><span class="option-letter">C</span><span class="option-text">Быстро перебежать на другой берег</span></div>
+                <div class="option" onclick="selectAnswer(6,'D')"><span class="option-letter">D</span><span class="option-text">Отойти и понаблюдать, как мост качается на ветру</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 7 -->
+        <div class="slide" id="slide-7">
+            <div class="question-header"><span class="question-counter">Вопрос 7 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 70%"></div></div>
+            <div class="question">Вы видите на мольберте брошенную на полпути абстрактную картину. Что вы делаете?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(7,'A')"><span class="option-letter">A</span><span class="option-text">Пытаетесь понять, что хотел изобразить художник</span></div>
+                <div class="option" onclick="selectAnswer(7,'B')"><span class="option-letter">B</span><span class="option-text">Представляете, что чувствовал художник, бросая кисть</span></div>
+                <div class="option" onclick="selectAnswer(7,'C')"><span class="option-letter">C</span><span class="option-text">Мысленно добавляете свой штрих — делаете картину своей</span></div>
+                <div class="option" onclick="selectAnswer(7,'D')"><span class="option-letter">D</span><span class="option-text">Просто смотрите — в незавершённости есть своя красота</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 8 -->
+        <div class="slide" id="slide-8">
+            <div class="question-header"><span class="question-counter">Вопрос 8 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+            <div class="question">Вам дарят необычную вещь, о назначении которой вы не догадываетесь. Ваша первая реакция?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(8,'A')"><span class="option-letter">A</span><span class="option-text">Ищете инструкцию или пытаетесь понять, как это работает</span></div>
+                <div class="option" onclick="selectAnswer(8,'B')"><span class="option-letter">B</span><span class="option-text">Думаете о том, кто подарил и с какими чувствами</span></div>
+                <div class="option" onclick="selectAnswer(8,'C')"><span class="option-letter">C</span><span class="option-text">Придумываете своё, нестандартное применение</span></div>
+                <div class="option" onclick="selectAnswer(8,'D')"><span class="option-letter">D</span><span class="option-text">Ставите на полку и любуетесь — пусть остаётся загадкой</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 9 -->
+        <div class="slide" id="slide-9">
+            <div class="question-header"><span class="question-counter">Вопрос 9 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div>
+            <div class="question">Вы находите странные часы без цифр, но с тремя стрелками разного цвета. Что они показывают?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(9,'A')"><span class="option-letter">A</span><span class="option-text">Пытаетесь понять, по какой логике они идут</span></div>
+                <div class="option" onclick="selectAnswer(9,'B')"><span class="option-letter">B</span><span class="option-text">Думаете, чьи воспоминания они могут отсчитывать</span></div>
+                <div class="option" onclick="selectAnswer(9,'C')"><span class="option-letter">C</span><span class="option-text">Придумываете своё объяснение — пусть даже абсурдное</span></div>
+                <div class="option" onclick="selectAnswer(9,'D')"><span class="option-letter">D</span><span class="option-text">Просто смотрите, как двигаются стрелки</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Вопрос 10 -->
+        <div class="slide" id="slide-10">
+            <div class="question-header"><span class="question-counter">Вопрос 10 из 10</span></div>
+            <div class="progress-bar"><div class="progress-fill" style="width: 100%"></div></div>
+            <div class="question">Вы стоите перед большим зеркалом в пустой комнате. Что видите в первую очередь?</div>
+            <div class="options">
+                <div class="option" onclick="selectAnswer(10,'A')"><span class="option-letter">A</span><span class="option-text">Своё отражение: одежду, позу, детали</span></div>
+                <div class="option" onclick="selectAnswer(10,'B')"><span class="option-letter">B</span><span class="option-text">Свои глаза и выражение лица</span></div>
+                <div class="option" onclick="selectAnswer(10,'C')"><span class="option-letter">C</span><span class="option-text">Как изменится отражение, если сдвинуться или улыбнуться</span></div>
+                <div class="option" onclick="selectAnswer(10,'D')"><span class="option-letter">D</span><span class="option-text">Пространство за спиной и то, как свет ложится на стекло</span></div>
+            </div>
+            <div class="nav-row"><button class="btn-back" onclick="goBack()">← Назад</button></div>
+        </div>
+
+        <!-- Результат -->
+        <div class="slide" id="slide-11">
+            <div class="result-section">
+                <h1>📊 Ваш результат</h1>
+                <div class="result-chart" id="resultChart"></div>
+                <div class="result-description" id="resultDescription"></div>
+                <button class="btn" onclick="restartTest()">Пройти тест заново</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
